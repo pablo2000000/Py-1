@@ -7,4 +7,5 @@ haslo = ""
 for i in range(dlugosc):
     haslo += random.choice(znaki)
 
+
 print(haslo)
